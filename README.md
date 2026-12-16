@@ -1,4 +1,4 @@
-# ha
+# Home Assistant
 
 ## Änderungen dokumentieren
 
@@ -8,7 +8,9 @@ Alle Änderungen am Projekt werden in der Datei [`changelog.md`](changelog.md) f
 
 Grundlegende architekturelle Entscheidungen werden als Architecture Decision Records (ADRs) dokumentiert. ADRs halten den Kontext einer Entscheidung, die gewählte Lösung und ihre Auswirkungen nachvollziehbar fest.
 
-### Vorgeschlagene Struktur
+### Dokumentation von ADRs
+
+ADRs werden im Verzeichnis `docs/adr/` abgelegt. Die Verzeichnisstruktur ist:
 
 ```text
 docs/
@@ -21,7 +23,7 @@ docs/
 - Jede Entscheidung erhält eine fortlaufende Nummer und einen kurzen, aussagekräftigen Dateinamen.
 - `docs/adr/README.md` dient als Index mit Nummer, Titel und Status aller ADRs.
 - Ein ADR enthält mindestens Titel, Status, Datum, Kontext, Entscheidung und Konsequenzen.
-- Bei Bedarf können betrachtete Alternativen sowie Verweise auf Diskussionen oder verwandte ADRs ergänzt werden.
+- Betrachtete Alternativen sowie Verweise auf Diskussionen oder verwandte ADRs werden ergänzt, wenn sie für das Verständnis hilfreich sind.
 - Einmal angenommene ADRs bleiben als Entscheidungshistorie erhalten. Änderungen werden durch einen neuen ADR dokumentiert, der den bisherigen Eintrag gegebenenfalls als abgelöst kennzeichnet.
 
 ### Vorlage für einen ADR
